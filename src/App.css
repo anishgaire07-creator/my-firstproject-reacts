@@ -1,0 +1,73 @@
+.div{
+    justify-items: center;
+    justify-content: center;
+}
+/* 1. Define the animation */
+@keyframes fadeSlideUp {
+  0% {
+    opacity: 0;
+    transform: translateY(50px); /* starts 50px lower */
+  }
+  100% {
+    opacity: 1;
+    transform: translateY(0); /* ends in normal position */
+  }
+}
+form{
+    background-color: rgb(210, 248, 230);
+    cursor: pointer;
+    border: 1px solid white;
+    justify-items: center;
+    justify-content: center;
+    width: 400px;
+    height: 300px;
+    border-radius: 5%;
+    font-weight: bold;
+    box-shadow:5px 5px 15px rgba(0, 0, 0, 0.5);;
+    animation: fadeSlideUp 1s ease forwards;
+}
+p{
+  justify-content: center;
+  transform: translateX(4%);
+}
+.hii{
+  transform: translateX(250%);
+}
+.hii{
+  font-size: medium;
+  background-color: rgb(161, 161, 211);
+}
+.pp{
+  list-style: none;
+  display: flex;
+  gap:350px;
+  font-size: 40px;
+  font-weight: bolder;
+  height: 60px;
+  width: auto;
+}
+.li{
+  height: 200px;
+  width: 200px;
+  list-style: none;
+  background-color: antiquewhite;
+  gap: 10px;
+  margin: 10px;
+  display: inline-block;
+  justify-items: center;
+  animation: fadeSlideUp  1s ease forwards;
+}
+.contaner{
+  display: flex;
+  gap: 10px;
+  padding: 10%;
+  justify-content: center;
+}
+img{
+   justify-content: center;
+}
+button{
+  transform: translateX(50%);
+  box-shadow: 5px 5px 15px rgba(0, 0, 0, 0.5);
+  cursor: pointer;
+}
